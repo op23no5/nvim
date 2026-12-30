@@ -13,13 +13,14 @@ local vo = vim.o
 vo.number = true
 vo.relativenumber = true
 vo.ignorecase = true
--- opt.cursorline = true
+vo.cursorline = true
 vo.shiftwidth = 4
 vo.tabstop = 4
 vo.expandtab= true
 vo.smartindent = true
 vo.mouse = ""
 vo.termguicolors = true
+
 -- window settings --
 vo.winblend = 0
 
@@ -37,6 +38,8 @@ api.nvim_create_autocmd("ColorScheme", {
 key("n", "<leader>cd", cmd.Ex, { desc = " explorer "} )
 key("n", "<M-;>", ":vnew<CR>", { desc = " empty vertical window "} )
 key("n", "<M-'>", ":quit<CR>", { desc = " quit "} )
+key("n", "<M-1>", "<C-w>h", { desc = "left window" })
+key("n", "<M-2>", "<C-w>l", { desc = "right window" })
 key("n", "<leader>tt", function()
     if vim.bo.modifiable and vim.fn.expand("%") ~= "" then
         vim.cmd("silent! update")
