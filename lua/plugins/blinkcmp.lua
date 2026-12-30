@@ -5,6 +5,9 @@ return {
     dependencies = { "rafamadriz/friendly-snippets" },
     opts = {
         enabled = function()
+            if vim.bo.filetype == "oil" then 
+                return false
+            end
             local row, col = unpack(vim.api.nvim_win_get_cursor(0))
             local ok, node = pcall(vim.treesitter.get_node, {
                 pos = { row - 1, math.max(col - 1, 0) },
