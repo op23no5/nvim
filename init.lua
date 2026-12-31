@@ -124,7 +124,7 @@ local toggle_terminal = function()
     end
 end
 vim.api.nvim_create_user_command("Floaterminal", toggle_terminal, {})
-key({ "n" , "t" }, "<leader>tt", toggle_terminal, { desc = "toggle terminal" })
+key({ "n"}, "<leader>tt", toggle_terminal, { desc = "toggle terminal" })
 
 -- yank highlight --
 
