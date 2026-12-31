@@ -3,7 +3,7 @@ return {
     branch = "main",
     lazy = false,
     dependencies = { "mason-org/mason.nvim" },
-    build = ":TSUpdate", 
+    build = ":TSUpdate",
     config = function()
         require("nvim-treesitter").install({
             "python", "lua", "rust", "html", "css", "javascript",
