@@ -25,6 +25,11 @@ return {
             end
             return true
         end,
+        keymap = {
+            preset = "default",
+            ["<CR>"] = { "accept", "fallback" },
+            ["<Tab>"] = { "accept", "snippet_forward", "fallback" },
+        },    
     },
 }
 
