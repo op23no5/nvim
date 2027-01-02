@@ -47,9 +47,12 @@ enablelsp("pylsp")
 enablelsp("lua_ls")
 enablelsp("rust_analyzer")
 enablelsp("pyright")
-enablelsp("clangd")
-enablelsp("clang_format")
-
+enablelsp("clang")
+enablelsp("clangformat")
+enablelsp("jsonls")
+enablelsp("prettier")
+enablelsp("taplo")
+enablelsp("julials")
 -- require --
 
 
